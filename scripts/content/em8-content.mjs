@@ -145,7 +145,7 @@ export const PROPERTIES = [
   {
     _id: 'property-waverly-creek',
     slug: 'waverly-creek-townhomes',
-    title: 'Waverly Creek Townhomes',
+    title: 'Waverly Creek',
     assetClass: 'townhomes',
     status: 'lease-up',
     city: 'Oak Forest',
